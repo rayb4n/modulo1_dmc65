@@ -7,10 +7,10 @@ st.write("Elaborado por: Julio Motta")
 st.image("Python_logo.png", width= 300)
 
 
-inicio_lista = st.number_imput("Ingrese el valor inicial del rango de su lista", value = 0)
+inicio_lista = st.number_input("Ingrese el valor inicial del rango de su lista", value = 0)
 
-fin_lista = ssst.number_input("Ingrese el valor final del rango de su lista", value = 10)
+fin_lista = st.number_input("Ingrese el valor final del rango de su lista", value = 10)
 
-lista + list(range(inicio_lista, fin_lista))
+lista = list(range(inicio_lista, fin_lista))
 
 st.write(lista)
