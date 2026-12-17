@@ -1,5 +1,6 @@
 import streamlit as st
 import numpy as np
+import libreria_funciones as lf
 
 st.title("Python for Analitycs Ed. 65")
 st.sidebar.image("DMC.png",width= 200)
@@ -29,5 +30,15 @@ elif modulo == "Arreglos":
 
 elif modulo == "Funciones":
   st.write("Se encuentra en el módulo de funciones")
+
+  costo = st.number_input("Ingrese el costo_base", value=70)
+  margen = st.number_input("Ingrese el margen_ganancia_pct", value=20)
+  descuento = st.number_input("Ingrese el descuento_pct", value=3)
+  iva = st.number_input("Ingrese el iva_pct", value=12)
+
+
+  preciofinal = lf.precio_venta_final(costo, margen, descuento, iva)
+  st.write(precio_final)
+
 else:
   st.write("Se encuentra en el módulo de POO")
