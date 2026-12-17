@@ -15,3 +15,11 @@ if modulo == "Listas":
   fin_lista = st.number_input("Ingrese el valor final del rango de su lista", value = 10)
   lista = list(range(inicio_lista, fin_lista))
   st.write(lista)
+
+elif modulo == "Arreglos":
+  st.write("Se encuentra en el módulo de arreglos")
+
+elif modulo == "Funciones":
+  st.write("Se encuentra en el módulo de funciones")
+else:
+  st.write("Se encuentra en el módulo de POO")
