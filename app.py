@@ -38,7 +38,7 @@ elif modulo == "Funciones":
 
 
   preciofinal = lf.precio_venta_final(costo, margen, descuento, iva)
-  st.write(precio_final)
+  st.write(preciofinal)
 
 else:
   st.write("Se encuentra en el módulo de POO")
